@@ -9,6 +9,6 @@
   cd ProyectoIntegrador
 
 3.Instalar Dependencias
-    ```bash
-    npm install
+  ```bash
+  npm install
 
