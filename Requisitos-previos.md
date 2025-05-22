@@ -12,12 +12,12 @@
 **Recomendado:** 4 GB o más (especialmente si usas complementos como JEE, Android, etc.)
 
 ## 💽 Espacio en disco:
-Mínimo: 500 MB (solo Eclipse)
+**Mínimo:** 500 MB (solo Eclipse)
 
 **Recomendado:** 1-3 GB (con Java JDK y otros componentes)
 
 ## ☕ Java Development Kit (JDK):
-Mínimo requerido: Java 11 (LTS)
+**Mínimo requerido:** Java 11 (LTS)
 
 **Recomendado:** Java 17 (LTS) o superior
 
