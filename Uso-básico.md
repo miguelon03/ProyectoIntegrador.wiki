@@ -13,6 +13,10 @@ Una vez registrado como **Monitor** te dará la posibilidad de acceder como **Mo
 ## Acceso como Monitor
 Accediendo como monitor tienes varias herramientas a tu disposición.
 
+## Actividades
+Accediendo tanto como **Monitor** o **Usuario** podrás ver las actividades ya creadas
+![actividades .jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/actividades%20.jpg)
+
 ### Nuevas Actividades
 Puedes crear actividades. 
 ![nuevaActividad-monitor.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/nuevaActividad-monitor.jpg)
@@ -22,3 +26,4 @@ Ajustando también fecha y hora cuando quieras que se impartan.
 ### Mis Actividades
 Desde este apartado podrás ver tus actividades creadas (con la posibilidad de modificarlas o borrarlas).
 ![misActividades-monitor.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/misActividades-monitor.jpg)
+
