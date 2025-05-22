@@ -12,7 +12,7 @@ una vez abierto hacer lo siguiente
    cd ProyectoIntegrador
 
 3. bajar todos los documentos que estén subidos al repositorio
-   ´´bash
+   ```bash
    git pull origin
 
 
