@@ -8,4 +8,4 @@ Hay dos tipos de credenciales de acceso como **Monitor** y como **Usuario**
 
 ## Acceso Monitor-Usuario
 Una vez registrado como **Monitor** te dará la posibilidad de acceder como **Monitor** o **Usuario**.
-[menuPrincipal.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/menuPrincipal.jpg)
+[Menú Principal](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/menuPrincipal.jpg)
