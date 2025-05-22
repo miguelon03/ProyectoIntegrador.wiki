@@ -11,9 +11,8 @@ una vez abierto hacer lo siguiente
    ```bash
    git pull origin
 
-3. Entrar en el repositorio del proyecto (opcional) 
-   ```bash
-   cd ProyectoIntegrador
+Los documentos deberían haberse clonado en la carpeta desde donde abriste GitBash.
 
-Una vez hecho todo esto, los documentos deberían haberse clonado en la carpeta desde donde abriste GitBash.
+Una vez hecho todo esto, deberás ir a la aplicación de **ECLIPSE**,
+donde donde tendrás que abrir el archivo para acceder al código.
 
