@@ -14,6 +14,9 @@ Una vez registrado como **Monitor** te dará la posibilidad de acceder como **Mo
 Accediendo tanto como **Monitor** o **Usuario** podrás ver las actividades ya creadas
 ![actividades .jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/actividades%20.jpg)
 
+## Salas
+También podrás comprobar las salas **disponibles** y su **Aforo Máximo**
+![verSalas-monitor-usuario.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/verSalas-monitor-usuario.jpg)
 
 ## Acceso como Monitor
 Accediendo como monitor tienes varias herramientas a tu disposición.
