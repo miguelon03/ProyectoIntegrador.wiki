@@ -1,4 +1,4 @@
-# Uso Básico de la aplicación
+# 🚀 Uso Básico de la Aplicación
 
 ## Log in
  Nada mas acceder tendrás que acceder utilizando un usuario y una contraseña previamente introducida en la **BBDD**.
