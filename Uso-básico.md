@@ -14,4 +14,5 @@ Una vez registrado como **Monitor** te dará la posibilidad de acceder como **Mo
 Accediendo como monitor tienes varias herramientas a tu disposición.
 
 ### Nuevas Actividades
-Puedes crear o borrar actividades. 
+Puedes crear actividades. 
+![nuevaActividad-monitor.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/nuevaActividad-monitor.jpg)
