@@ -16,4 +16,5 @@ Accediendo como monitor tienes varias herramientas a tu disposición.
 ### Nuevas Actividades
 Puedes crear actividades. 
 ![nuevaActividad-monitor.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/nuevaActividad-monitor.jpg)
-Ajustando tambien fecha y hora cuando quieras que se impartan.
+Ajustando también fecha y hora cuando quieras que se impartan.
+![fechaNueva-actividad.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/fechaNueva-actividad.jpg)
