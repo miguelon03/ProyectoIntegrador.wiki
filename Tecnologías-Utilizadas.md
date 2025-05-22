@@ -10,4 +10,4 @@ Como métodos para la comunicación hemos utilizado **DISCORD** y **WHATSAPP**.
 ### Planificación 
 Para la planificación del proyecto hemos utilizado la herramienta **TRELLO**.  
 ### Realización de Contenido
-Para la creación de logos y Diagramas tanto de clase como de uso hemos utilizado **CANVA** y **DRAWIO**.
+Para la creación de logos, Diagramas de clase y Diagramas de caso de uso hemos utilizado **CANVA** y **DRAWIO**.
