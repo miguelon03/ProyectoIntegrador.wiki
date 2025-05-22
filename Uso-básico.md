@@ -39,3 +39,7 @@ Accediendo como **Usuario** automáticamente te lleva al **Menú Principal**
 ### Inscripción Actividad
 Una vez dentro podrás acceder a las actividades disponibles e inscribirte en ellas
 ![actividadesInscripcion-usuario.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/actividadesInscripcion-usuario.jpg)
+
+### Mis Actividades Usuario
+Ya inscrito o no en alguna actividad al acceder al apartado **Mis Actividades** podrás ver las actividades a las que te inscribiste
+![mis actividades-usuario.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/mis%20actividades-usuario.jpg)
