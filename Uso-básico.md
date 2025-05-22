@@ -42,4 +42,5 @@ Una vez dentro podrás acceder a las actividades disponibles e inscribirte en el
 
 ### Mis Actividades Usuario
 Ya inscrito o no en alguna actividad al acceder al apartado **Mis Actividades** podrás ver las actividades a las que te inscribiste
+(con la posibilidad de eliminar la inscripción)
 ![mis actividades-usuario.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/mis%20actividades-usuario.jpg)
