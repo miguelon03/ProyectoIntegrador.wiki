@@ -32,3 +32,6 @@ Ajustando también fecha y hora cuando quieras que se impartan.
 Desde este apartado podrás ver tus actividades creadas (con la posibilidad de modificarlas o borrarlas).
 ![misActividades-monitor.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/misActividades-monitor.jpg)
 
+## Acceso como Usuario
+Accediendo como **Usuario** automáticamente te lleva al **Menú Principal** 
+![menuPrincipal-usuario.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/menuPrincipal-usuario.jpg)
