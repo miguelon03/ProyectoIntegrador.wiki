@@ -21,3 +21,4 @@ Ajustando también fecha y hora cuando quieras que se impartan.
 
 ### Mis Actividades
 Desde este apartado podrás ver tus actividades creadas (con la posibilidad de modificarlas o borrarlas).
+![mis actividades-usuario.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/mis%20actividades-usuario.jpg)
