@@ -8,7 +8,7 @@ Hay dos tipos de credenciales de acceso como **Monitor** y como **Usuario**
 
 ## Acceso Monitor-Usuario
 Una vez registrado como **Monitor** te dará la posibilidad de acceder como **Monitor** o **Usuario**.
-![Menú Principal](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/menuPrincipal.jpg)
+![vistaEleccion alumno-monitor.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/vistaEleccion%20alumno-monitor.jpg)
 
 
 ## Actividades
