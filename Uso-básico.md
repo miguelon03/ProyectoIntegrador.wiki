@@ -18,3 +18,6 @@ Puedes crear actividades.
 ![nuevaActividad-monitor.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/nuevaActividad-monitor.jpg)
 Ajustando también fecha y hora cuando quieras que se impartan.
 ![fechaNueva-actividad.jpg](https://github.com/miguelon03/ProyectoIntegrador/blob/main/img/fechaNueva-actividad.jpg)
+
+### Mis Actividades
+Desde este apartado podrás ver tus actividades creadas (con la posibilidad de modificarlas o borrarlas).
