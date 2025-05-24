@@ -3,6 +3,7 @@
 Nuestro proyecto se compone de 6 paquetes en donde están contenidas las clases.
 
 ## bbdd
+
 ### AccesoBBDD
 En esta clase tenemos contenido todo lo relacionado con la conexión entre la base de datos y la programación.
 
@@ -43,12 +44,48 @@ Este Controlador da la posibilidad de editar las actividades ya creadas por el *
 Este Controlador guarda los cambios y se asegura de que estos sean posibles(Una fecha ya pasada, otra actividad en el mismo horario).
 
 ### ControladorInscripcion
- Controlador que acredita el acceso/inscripción a un **Usuario** una actividad creada.
+Controlador que acredita el acceso/inscripción a un **Usuario** una actividad creada.
 
 ### ControladorLogin
 Este controlador verifica el acceso a la cuenta y determina si el credencial es de un **Monitor** o **Usuario**.
 
 ### ControladorMisActividadesMonitor
+Muestra el apartado **Mis actividades** en el menú del **Monitor**.
+
+### ControladorMisActividadesUsuario
+Muestra el apartado **Mis actividades** en el menú del **Usuario**.
+
+### ControladorNuevaActividadMonitor
+Muestra el apartado **Nueva Actividad** en el menú del **Monitor**.
+
+### ControladorNuevaActividadUsuario
+Muestra el apartado **Nueva Actividad** en el menú del **usuario**.
+
+### ControladorVerActividadesMonitor
+Muestra el apartado **Ver Actividades** en el menú del **Monitor**.
+
+### ControladorVerActividadesUsuario
+Muestra el apartado **Ver Actividades** en el menú del **Usuario**.
+
+### ControladorVerSalasMonitor
+Muestra el apartado **Salas** en el menú del **Monitor**.
+
+### ControladorVerSalasMonitor
+Muestra el apartado **Salas** en el menú del **Monitor**.
+
+
+## Main
+
+### Main
+El **Main** es el encargado de que todo lo programado sea ejecutable.
+
+## Modelo
+
+### Actividad
+Se almacenan los **Datos** para todo aquello que tenga que ver con las actividades(**Mis actividades**, **Nueva Actividad**).
+
+### Inscripción
+
 
 
 
