@@ -95,7 +95,7 @@ Se registra la inscripción del **Usuario** a la actividad seleccionada.
 
 ## Vistas
 
-###PanelDatosPersonales
+### PanelDatosPersonales
 Vista del apartado **Datos Personales**
 
 ### PanelEditarActividad
@@ -104,31 +104,31 @@ Vista del Apartado **Mis Actividades** del **Monitor** al pulsar **Editar**.
 ### PanelMisActividadesMonitor
 Vista del Apartado **Mis Actividades** del **Monitor**.
 
-###panelMisActividadesUsuario
+### PanelMisActividadesUsuario
 Vista del Apartado **Mis Actividades** del **Usuario**.
 
-###PanelNuevaActividad
+### PanelNuevaActividad
 Vista del Apartado **Nueva Actividad** del **Monitor**.
 
-###PanelVerActividadesMonitor
+### PanelVerActividadesMonitor
 Vista del Apartado **Ver Actividades** del **Monitor**.
 
-###PanelVerActividadesUsuario
+### PanelVerActividadesUsuario
 Vista del Apartado **Ver Actividades** del **Usuario**.
 
-###PanelVerSalas
+### PanelVerSalas
 Vista del Apartado **Salas**.
 
-###VistaEleccion
+### VistaEleccion
 Vista antes del **Menú Principal** donde se ha de elegir si se entra como **Monitor** o **Usuario**.
 
-###VistaLogin
+### VistaLogin
 Vista de Acceso al programa.
 
-###VistaMenuPrincipalMonitor
+### VistaMenuPrincipalMonitor
 Vista del **Menú Principal** cuando accedes como **Monitor**.
 
-###VistaMenuPrincipalUsuario
+### VistaMenuPrincipalUsuario
 Vista del **Menú Principal** cuando accedes como **Monitor**.
  
 
