@@ -85,6 +85,52 @@ El **Main** es el encargado de que todo lo programado sea ejecutable.
 Se almacenan los **Datos** para todo aquello que tenga que ver con las actividades(**Mis actividades**, **Nueva Actividad**).
 
 ### Inscripción
+Se registra la inscripción del **Usuario** a la actividad seleccionada.
+
+### Sala
+
+
+### Usuario
+
+
+## Vistas
+
+###PanelDatosPersonales
+Vista del apartado **Datos Personales**
+
+### PanelEditarActividad
+Vista del Apartado **Mis Actividades** del **Monitor** al pulsar **Editar**.
+
+### PanelMisActividadesMonitor
+Vista del Apartado **Mis Actividades** del **Monitor**.
+
+###panelMisActividadesUsuario
+Vista del Apartado **Mis Actividades** del **Usuario**.
+
+###PanelNuevaActividad
+Vista del Apartado **Nueva Actividad** del **Monitor**.
+
+###PanelVerActividadesMonitor
+Vista del Apartado **Ver Actividades** del **Monitor**.
+
+###PanelVerActividadesUsuario
+Vista del Apartado **Ver Actividades** del **Usuario**.
+
+###PanelVerSalas
+Vista del Apartado **Salas**.
+
+###VistaEleccion
+Vista antes del **Menú Principal** donde se ha de elegir si se entra como **Monitor** o **Usuario**.
+
+###VistaLogin
+Vista de Acceso al programa.
+
+###VistaMenuPrincipalMonitor
+Vista del **Menú Principal** cuando accedes como **Monitor**.
+
+###VistaMenuPrincipalUsuario
+Vista del **Menú Principal** cuando accedes como **Monitor**.
+ 
 
 
 
