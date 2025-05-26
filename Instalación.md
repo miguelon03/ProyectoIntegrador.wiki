@@ -3,11 +3,16 @@
 Deberás crear una carpeta en tu escritorio y dentro de este abrir **Gitbash**,
 una vez abierto hacer lo siguiente
 
-1. Clona el repositorio:
+1.inicializar gitbash.
+  Una vez la Consola abierta el comando que se ha de introducir para inicializar el programa es.
+  ``bash
+  git init
+
+2. Clona el repositorio:
    ```bash
    git clone https://github.com/miguelon03/ProyectoIntegrador
 
-2. bajar todos los documentos que estén subidos al repositorio
+3. bajar todos los documentos que estén subidos al repositorio
    ```bash
    git pull origin
 
