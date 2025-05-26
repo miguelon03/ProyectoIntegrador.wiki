@@ -34,9 +34,6 @@ Muestra por pantalla los datos personales del credencial **Monitor** en el apart
 ### ControladorDatosPersonalesUsuario
 Muestra por pantalla los datos personales del credencial **Usuario** en el apartado **Datos Personales**
 
-### ControladorEditar
-Este Controlador ...
-
 ### ControladorEditarActividadMonitor
 Este Controlador da la posibilidad de editar las actividades ya creadas por el **Monitor**.
 
@@ -82,16 +79,16 @@ El **Main** es el encargado de que todo lo programado sea ejecutable.
 ## Modelo
 
 ### Actividad
-Se almacenan los **Datos** para todo aquello que tenga que ver con las actividades(**Mis actividades**, **Nueva Actividad**).
+Clase donde se almacenan los **Atributos** de los Objetos **Actividad**.
 
 ### Inscripción
-Se registra la inscripción del **Usuario** a la actividad seleccionada.
+Clase donde se almacenan los **Atributos** de los Objetos **inscripción**.
 
 ### Sala
-
+Clase donde se almacenan los **Atributos** de los Objetos **Sala**.
 
 ### Usuario
-
+Clase donde se almacenan los **Atributos** de los Objetos **Usuario**.
 
 ## Vistas
 
