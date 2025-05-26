@@ -3,10 +3,10 @@
 Deberás crear una carpeta en tu escritorio y dentro de este abrir **Gitbash**,
 una vez abierto hacer lo siguiente
 
-1.inicializar gitbash:
-  Una vez la Consola abierta el comando que se ha de introducir para inicializar el programa es.
-  ```bash
-  git init
+1. inicializar gitbash:
+   Una vez la Consola abierta el comando que se ha de introducir para inicializar el programa es.
+   ```bash
+   git init
 
 2. Clona el repositorio:
    ```bash
