@@ -5,7 +5,7 @@ una vez abierto hacer lo siguiente
 
 1.inicializar gitbash.
   Una vez la Consola abierta el comando que se ha de introducir para inicializar el programa es.
-  ``bash
+  ```bash
   git init
 
 2. Clona el repositorio:
