@@ -1,4 +1,4 @@
-# Requisitos mínimos para Eclipse IDE
+# Requisitos mínimos
 ## 🖥️ Sistema operativo:
 **Windows:** 7/8/10/11 (64 bits recomendado)
 
